@@ -1,0 +1,139 @@
+# ===========================================================================
+#   Relicforge
+#   Legendary relics, Shrines and Awakening rituals.
+#
+#   Text uses MiniMessage formatting: https://docs.advntr.dev/minimessage/format.html
+#   Run /relic reload after editing.
+# ===========================================================================
+
+prefix: "<dark_gray>[</dark_gray><gradient:#C9A6FF:#7A3CFF>Relicforge</gradient><dark_gray>]</dark_gray> "
+
+# Only one copy of each relic can ever be awakened. Use /relic reset <relic> to free one up.
+# You can override this per relic below with "unique: false".
+unique-relics: true
+
+# Worlds where relic abilities do nothing.
+disabled-worlds: []
+
+hud:
+  # Show ability cooldowns on the action bar while holding a relic weapon.
+  action-bar: true
+
+abilities:
+  # Multiplies all ability damage. 0.5 = half damage, 2.0 = double.
+  damage-multiplier: 1.0
+  # Whether abilities can hit mobs at all.
+  hit-mobs: true
+  # Whether abilities can hit passive mobs (cows, villagers...). Hostile mobs and players are always valid targets.
+  hit-passive-mobs: true
+  keep-cooldowns-on-relog: true
+
+# ---------------------------------------------------------------- shrines
+shrine:
+  # The four pillars sit 2 blocks diagonally from the Shrine Core (at x+-2, z+-2).
+  # Set pillar-height to 0 to make a lone Shrine Core work by itself.
+  pillar-block: CRYING_OBSIDIAN
+  pillar-height: 2
+  # If true, explosions can't break pillars (so TNT can't stop a ritual).
+  pillars-explosion-proof: false
+
+ritual:
+  # How long an Awakening takes.
+  duration-seconds: 300
+  # The channeler must stay within this many blocks of the Shrine Core.
+  channel-radius: 15
+  # How many Awakenings can run at once across the whole server. 0 = no limit.
+  max-concurrent: 1
+  # Broadcast the Shrine coordinates when a ritual starts and at each reminder.
+  announce-coordinates: true
+  # Reminder broadcast interval. Reminders also fire at 30s and 10s left.
+  announce-every-seconds: 60
+
+# ----------------------------------------------------------- announcements
+announcements:
+  shrine-crafted:
+    enabled: true
+    # Play the sound sequence for every online player (false = only the crafter hears it).
+    sound-for-everyone: true
+    title: "<gradient:#E9D7FF:#9B5CFF><bold>SHRINE FORGED</bold></gradient>"
+    subtitle: "<gray>The relics have felt your call</gray>"
+    # <player> is replaced with the crafter's name.
+    message:
+      - ""
+      - "<gradient:#3B1D7A:#C9A6FF:#3B1D7A><strikethrough>                                                  </strikethrough></gradient>"
+      - "<gradient:#E9D7FF:#9B5CFF><bold>       ✦  A SHRINE HAS BEEN FORGED  ✦</bold></gradient>"
+      - ""
+      - "<gray>    <white><bold><player></bold></white> has crafted a <gradient:#C9A6FF:#7A3CFF>Shrine Core</gradient>.</gray>"
+      - "<dark_gray><italic>    Somewhere deep below, the relics begin to stir...</italic></dark_gray>"
+      - "<gradient:#3B1D7A:#C9A6FF:#3B1D7A><strikethrough>                                                  </strikethrough></gradient>"
+      - ""
+
+  relic-crafted:
+    enabled: true
+    # <player> = crafter, <relic> = relic name, <relic_color> = that relic's colour.
+    message:
+      - "<relic_color>✧ <white><player></white> <gray>has forged</gray> <relic_color><bold>Dormant <relic></bold><gray>. It waits to be awakened...</gray>"
+
+# ------------------------------------------------------------------ armor
+armor:
+  cuirass-damage-reduction: 0.12
+  double-jump-cooldown: 3.0
+  # Shrinebound full-set bonus.
+  last-stand-cooldown: 300
+  set-cooldown-reduction: 0.15
+
+protection:
+  # Allow relics in anvils (renaming / enchant books). Grindstones and smithing tables are always blocked.
+  allow-anvil: false
+  dropped-relics-glow: true
+
+# ----------------------------------------------------------------- relics
+# Per-relic settings. Cooldowns are in seconds.
+relics:
+  emberfang:
+    enabled: true
+    ability1-cooldown: 12
+    ability2-cooldown: 35
+  tidecaller:
+    enabled: true
+    ability1-cooldown: 10
+    ability2-cooldown: 40
+  galeheart:
+    enabled: true
+    ability1-cooldown: 20
+    ability2-cooldown: 30
+    updraft-power: 1.6
+  gravemourn:
+    enabled: true
+    ability1-cooldown: 14
+    ability2-cooldown: 45
+    lifesteal: 0.20
+  stormpiercer:
+    enabled: true
+    ability1-cooldown: 15
+    ability2-cooldown: 50
+  frostbind:
+    enabled: true
+    ability1-cooldown: 12
+    ability2-cooldown: 40
+    tomb-duration-ticks: 50
+    # Place real (temporary) packed ice around the target. Only air is replaced, and it's removed afterwards.
+    tomb-places-ice: true
+  voidstep:
+    enabled: true
+    ability1-cooldown: 8
+    ability2-cooldown: 30
+    blink-range: 10.0
+  thornwhisper:
+    enabled: true
+    ability1-cooldown: 14
+    ability2-cooldown: 35
+    root-duration-ticks: 60
+  wardplate_helm:
+    enabled: true
+  wardplate_cuirass:
+    enabled: true
+  wardplate_greaves:
+    enabled: true
+  wardplate_treads:
+    enabled: true

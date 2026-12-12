@@ -1,0 +1,32 @@
+name: Relicforge
+version: '${project.version}'
+main: dev.relicforge.RelicforgePlugin
+api-version: '1.21'
+description: Legendary relics, shrines and awakening rituals.
+authors: [YourName]
+softdepend: [WorldGuard]
+
+commands:
+  relic:
+    description: Relicforge main command.
+    usage: /relic help
+  ability1:
+    description: Use the primary ability of the relic you are holding.
+  ability2:
+    description: Use the secondary ability of the relic you are holding.
+  trust:
+    description: Trust a player so your relic abilities never hit them.
+    usage: /trust <player>
+  untrust:
+    description: Stop trusting a player.
+    usage: /untrust <player>
+  trusted:
+    description: List the players you trust.
+
+permissions:
+  relicforge.admin:
+    description: Give relics, reset relics, reload config, manage shrines.
+    default: op
+  relicforge.use:
+    description: Use relic abilities.
+    default: true

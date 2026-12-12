@@ -1,0 +1,135 @@
+# ---------------------------------------------------------------------------
+#  Relicforge recipes
+#
+#  Every recipe is a normal 3x3 crafting-table recipe.
+#  "shape" is three rows of three characters. A space means "leave empty".
+#  "ingredients" maps each character to a Minecraft material name
+#  (https://jd.papermc.io/paper/1.21.4/org/bukkit/Material.html)
+#  or to one of these special Relicforge items:
+#     relic_core   - the Relic Core crafted below
+#
+#  Relic recipes produce the DORMANT relic. It must be awakened at a Shrine.
+#  Run /relic reload after editing this file.
+# ---------------------------------------------------------------------------
+
+relic-core:
+  shape: ["DED", "ENE", "DED"]
+  ingredients:
+    D: DIAMOND_BLOCK
+    E: ECHO_SHARD
+    N: NETHER_STAR
+
+shrine-core:
+  shape: ["CAC", "ALA", "CAC"]
+  ingredients:
+    C: CRYING_OBSIDIAN
+    A: AMETHYST_BLOCK
+    L: LODESTONE
+
+relics:
+  emberfang:
+    shape: ["BGB", "FRF", "BNB"]
+    ingredients:
+      B: BLAZE_ROD
+      G: GHAST_TEAR
+      F: FIRE_CHARGE
+      R: relic_core
+      N: NETHERITE_SWORD
+
+  tidecaller:
+    shape: ["SCS", "PRP", "STS"]
+    ingredients:
+      S: NAUTILUS_SHELL
+      C: CONDUIT
+      P: PRISMARINE_CRYSTALS
+      R: relic_core
+      T: TRIDENT
+
+  galeheart:
+    shape: ["BWB", "WRW", "BMB"]
+    ingredients:
+      B: BREEZE_ROD
+      W: WIND_CHARGE
+      R: relic_core
+      M: MACE
+
+  gravemourn:
+    shape: ["KEK", "URU", "KHK"]
+    ingredients:
+      K: SCULK_CATALYST
+      E: ECHO_SHARD
+      U: WITHER_SKELETON_SKULL
+      R: relic_core
+      H: NETHERITE_HOE
+
+  stormpiercer:
+    shape: ["LOL", "CRC", "LNL"]
+    ingredients:
+      L: LIGHTNING_ROD
+      O: OMINOUS_TRIAL_KEY
+      C: COPPER_BULB
+      R: relic_core
+      N: NETHERITE_SWORD
+
+  frostbind:
+    shape: ["BPB", "IRI", "BAB"]
+    ingredients:
+      B: BLUE_ICE
+      P: POWDER_SNOW_BUCKET
+      I: DIAMOND_BLOCK
+      R: relic_core
+      A: NETHERITE_AXE
+
+  voidstep:
+    shape: ["ESE", "DRD", "ENE"]
+    ingredients:
+      E: ENDER_EYE
+      S: SHULKER_SHELL
+      D: DRAGON_BREATH
+      R: relic_core
+      N: NETHERITE_SWORD
+
+  thornwhisper:
+    shape: ["SPS", "ARA", "SNS"]
+    ingredients:
+      S: SPORE_BLOSSOM
+      P: PITCHER_PLANT
+      A: GOLDEN_APPLE
+      R: relic_core
+      N: NETHERITE_SWORD
+
+  wardplate_helm:
+    shape: ["GTG", "DRD", "GHG"]
+    ingredients:
+      G: GOLD_BLOCK
+      T: TURTLE_HELMET
+      D: DIAMOND_BLOCK
+      R: relic_core
+      H: NETHERITE_HELMET
+
+  wardplate_cuirass:
+    shape: ["GTG", "DRD", "GCG"]
+    ingredients:
+      G: GOLD_BLOCK
+      T: TOTEM_OF_UNDYING
+      D: DIAMOND_BLOCK
+      R: relic_core
+      C: NETHERITE_CHESTPLATE
+
+  wardplate_greaves:
+    shape: ["GFG", "DRD", "GLG"]
+    ingredients:
+      G: GOLD_BLOCK
+      F: RABBIT_FOOT
+      D: DIAMOND_BLOCK
+      R: relic_core
+      L: NETHERITE_LEGGINGS
+
+  wardplate_treads:
+    shape: ["GPG", "DRD", "GBG"]
+    ingredients:
+      G: GOLD_BLOCK
+      P: PHANTOM_MEMBRANE
+      D: DIAMOND_BLOCK
+      R: relic_core
+      B: NETHERITE_BOOTS
